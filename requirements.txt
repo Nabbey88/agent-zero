@@ -4,7 +4,7 @@ docker==7.1.0
 duckduckgo-search==6.1.12
 pyreqwest-impersonate==0.5.3  # freeze nearest wheel-backed release; 0.5.5 is source-only
 faiss-cpu==1.11.0
-fastmcp==3.2.4
+fastmcp==3.4.10
 fasta2a==0.5.0
 flask[async]==3.0.3
 flask-basicauth==0.2.0
