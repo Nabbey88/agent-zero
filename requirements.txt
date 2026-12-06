@@ -29,7 +29,7 @@ mcp==1.27.0
 newspaper3k==0.2.8
 paramiko==3.5.0
 patchright==1.61.2
-pypdf==6.0.0
+pypdf==6.21.4
 python-dotenv==1.1.0
 pytz==2024.2
 sentence-transformers==3.0.1
