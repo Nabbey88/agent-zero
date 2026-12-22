@@ -24,7 +24,7 @@ litellm==1.88.1  # CVE-2026-42271 fix: patched floor is 1.83.7
 openai==2.41.1
 openai-whisper==20250625
 lxml_html_clean>=0.4.0  # CVE-2024-52595 fix: XSS CWE-79 CVSS 8.4
-markdown==3.7
+markdown==3.8.1
 mcp==1.27.0
 newspaper3k==0.2.8
 paramiko==3.5.0
